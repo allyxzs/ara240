@@ -1,0 +1,14 @@
+{
+  "podcast": "Clube do Livro em Áudio (fictício)",
+  "episodio": "Ep. 3 — Contos do bairro",
+  "participantes": ["Lia", "João", "Marina"],
+  "blocos": [
+    {"titulo": "Vinheta e abertura", "minutos": 3, "responsavel": "Lia", "tipo": "abertura"},
+    {"titulo": "O conto da semana, lido em voz alta", "minutos": 15, "responsavel": "Marina", "tipo": "quadro"},
+    {"titulo": "Conversa: o bairro como personagem", "minutos": 20, "responsavel": "João", "tipo": "conversa"},
+    {"titulo": "Indicações dos ouvintes", "minutos": 7, "responsavel": "Lia", "tipo": "quadro"},
+    {"titulo": "Encerramento e próximo episódio", "minutos": 3, "responsavel": "Marina", "tipo": "encerramento"}
+  ],
+  "gravacao": {"data": "2026-12-21", "local": "biblioteca do bairro (fictícia)", "backup": true},
+  "publicacao": {"capa": true, "descricao_revisada": true, "transcricao": true, "direitos_musica": true}
+}
